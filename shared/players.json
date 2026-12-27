@@ -1,0 +1,2297 @@
+[
+ {
+  "id": 1001,
+  "name": "Ruturaj Gaikwad",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 91,
+  "country": "India"
+ },
+ {
+  "id": 1002,
+  "name": "Sanju Samson",
+  "role": "WK",
+  "foreign": false,
+  "base": 200,
+  "rating": 92,
+  "country": "India"
+ },
+ {
+  "id": 1003,
+  "name": "Shivam Dube",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 86,
+  "country": "India"
+ },
+ {
+  "id": 1004,
+  "name": "Dewald Brevis",
+  "role": "BAT",
+  "foreign": true,
+  "base": 150,
+  "rating": 80,
+  "country": "Overseas"
+ },
+ {
+  "id": 1005,
+  "name": "Liam Livingstone",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 84,
+  "country": "Overseas"
+ },
+ {
+  "id": 1006,
+  "name": "Noor Ahmad",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 88,
+  "country": "Overseas"
+ },
+ {
+  "id": 1007,
+  "name": "Akeal Hosein",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 82,
+  "country": "Overseas"
+ },
+ {
+  "id": 1008,
+  "name": "Jamie Overton",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 81,
+  "country": "Overseas"
+ },
+ {
+  "id": 1009,
+  "name": "Jack Edwards",
+  "role": "AR",
+  "foreign": true,
+  "base": 100,
+  "rating": 74,
+  "country": "Overseas"
+ },
+ {
+  "id": 1010,
+  "name": "Rahul Chahar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1011,
+  "name": "Mukesh Choudhary",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 75,
+  "country": "India"
+ },
+ {
+  "id": 1012,
+  "name": "Anshul Kamboj",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 85,
+  "country": "India"
+ },
+ {
+  "id": 1013,
+  "name": "Gurjapneet Singh",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1014,
+  "name": "Shreyas Gopal",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 73,
+  "country": "India"
+ },
+ {
+  "id": 1015,
+  "name": "Sarfaraz Khan",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1016,
+  "name": "Ayush Mhatre",
+  "role": "BAT",
+  "foreign": false,
+  "base": 75,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1017,
+  "name": "Kartik Sharma",
+  "role": "WK",
+  "foreign": false,
+  "base": 75,
+  "rating": 65,
+  "country": "India"
+ },
+ {
+  "id": 1018,
+  "name": "Ramakrishna Ghosh",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1019,
+  "name": "Urvil Patel",
+  "role": "WK",
+  "foreign": false,
+  "base": 75,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1020,
+  "name": "Jasprit Bumrah",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 98,
+  "country": "India"
+ },
+ {
+  "id": 1021,
+  "name": "Suryakumar Yadav",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 95,
+  "country": "India"
+ },
+ {
+  "id": 1022,
+  "name": "Rohit Sharma",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 90,
+  "country": "India"
+ },
+ {
+  "id": 1023,
+  "name": "Tilak Varma",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 91,
+  "country": "India"
+ },
+ {
+  "id": 1024,
+  "name": "Arshdeep Singh",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 90,
+  "country": "India"
+ },
+ {
+  "id": 1025,
+  "name": "Quinton de Kock",
+  "role": "WK",
+  "foreign": true,
+  "base": 200,
+  "rating": 91,
+  "country": "Overseas"
+ },
+ {
+  "id": 1026,
+  "name": "Will Jacks",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 84,
+  "country": "Overseas"
+ },
+ {
+  "id": 1027,
+  "name": "Mitchell Santner",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1028,
+  "name": "Ryan Rickelton",
+  "role": "WK",
+  "foreign": true,
+  "base": 150,
+  "rating": 89,
+  "country": "Overseas"
+ },
+ {
+  "id": 1029,
+  "name": "Sherfane Rutherford",
+  "role": "BAT",
+  "foreign": true,
+  "base": 150,
+  "rating": 80,
+  "country": "Overseas"
+ },
+ {
+  "id": 1030,
+  "name": "Corbin Bosch",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 84,
+  "country": "Overseas"
+ },
+ {
+  "id": 1031,
+  "name": "Shardul Thakur",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 81,
+  "country": "India"
+ },
+ {
+  "id": 1032,
+  "name": "Naman Dhir",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1033,
+  "name": "Raj Angad Bawa",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1034,
+  "name": "Ashwani Kumar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1035,
+  "name": "Raghu Sharma",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1036,
+  "name": "Virat Kohli",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 96,
+  "country": "India"
+ },
+ {
+  "id": 1037,
+  "name": "Rajat Patidar",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 90,
+  "country": "India"
+ },
+ {
+  "id": 1038,
+  "name": "Phil Salt",
+  "role": "WK",
+  "foreign": true,
+  "base": 150,
+  "rating": 89,
+  "country": "Overseas"
+ },
+ {
+  "id": 1039,
+  "name": "Josh Hazlewood",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 92,
+  "country": "Overseas"
+ },
+ {
+  "id": 1040,
+  "name": "Bhuvneshwar Kumar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 93,
+  "country": "India"
+ },
+ {
+  "id": 1041,
+  "name": "Krunal Pandya",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 83,
+  "country": "India"
+ },
+ {
+  "id": 1042,
+  "name": "Venkatesh Iyer",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 87,
+  "country": "India"
+ },
+ {
+  "id": 1043,
+  "name": "Devdutt Padikkal",
+  "role": "BAT",
+  "foreign": false,
+  "base": 150,
+  "rating": 82,
+  "country": "India"
+ },
+ {
+  "id": 1044,
+  "name": "Jitesh Sharma",
+  "role": "WK",
+  "foreign": false,
+  "base": 150,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1045,
+  "name": "Tim David",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 84,
+  "country": "Overseas"
+ },
+ {
+  "id": 1046,
+  "name": "Romario Shepherd",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 81,
+  "country": "Overseas"
+ },
+ {
+  "id": 1047,
+  "name": "Jacob Duffy",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 100,
+  "rating": 76,
+  "country": "Overseas"
+ },
+ {
+  "id": 1048,
+  "name": "Jordan Cox",
+  "role": "BAT",
+  "foreign": true,
+  "base": 100,
+  "rating": 75,
+  "country": "Overseas"
+ },
+ {
+  "id": 1049,
+  "name": "Nuwan Thushara",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 100,
+  "rating": 79,
+  "country": "Overseas"
+ },
+ {
+  "id": 1050,
+  "name": "Yash Dayal",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1051,
+  "name": "Suyash Sharma",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1052,
+  "name": "Rasikh Dar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1053,
+  "name": "Abhinandan Singh",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1054,
+  "name": "Kanishk Chouhan",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1055,
+  "name": "Vicky Ostwal",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1056,
+  "name": "Sunil Narine",
+  "role": "AR",
+  "foreign": true,
+  "base": 200,
+  "rating": 94,
+  "country": "Overseas"
+ },
+ {
+  "id": 1057,
+  "name": "Varun Chakaravarthy",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 90,
+  "country": "India"
+ },
+ {
+  "id": 1058,
+  "name": "Rinku Singh",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 91,
+  "country": "India"
+ },
+ {
+  "id": 1059,
+  "name": "Cameron Green",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 88,
+  "country": "Overseas"
+ },
+ {
+  "id": 1060,
+  "name": "Finn Allen",
+  "role": "WK",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1061,
+  "name": "Rovman Powell",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 81,
+  "country": "Overseas"
+ },
+ {
+  "id": 1062,
+  "name": "Tim Seifert",
+  "role": "WK",
+  "foreign": true,
+  "base": 100,
+  "rating": 78,
+  "country": "Overseas"
+ },
+ {
+  "id": 1063,
+  "name": "Harshit Rana",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1064,
+  "name": "Vaibhav Arora",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1065,
+  "name": "Ramandeep Singh",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 79,
+  "country": "India"
+ },
+ {
+  "id": 1066,
+  "name": "Angkrish Raghuvanshi",
+  "role": "BAT",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1067,
+  "name": "Manish Pandey",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 75,
+  "country": "India"
+ },
+ {
+  "id": 1068,
+  "name": "Kartik Tyagi",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 82,
+  "country": "India"
+ },
+ {
+  "id": 1069,
+  "name": "Anukul Roy",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 73,
+  "country": "India"
+ },
+ {
+  "id": 1070,
+  "name": "Prashant Solanki",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1071,
+  "name": "Sarthak Ranjan",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1072,
+  "name": "Saurabh Dubey",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 75,
+  "country": "India"
+ },
+ {
+  "id": 1073,
+  "name": "Pat Cummins",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 91,
+  "country": "Overseas"
+ },
+ {
+  "id": 1074,
+  "name": "Heinrich Klaasen",
+  "role": "WK",
+  "foreign": true,
+  "base": 200,
+  "rating": 95,
+  "country": "Overseas"
+ },
+ {
+  "id": 1075,
+  "name": "Abhishek Sharma",
+  "role": "AR",
+  "foreign": false,
+  "base": 200,
+  "rating": 93,
+  "country": "India"
+ },
+ {
+  "id": 1076,
+  "name": "Ishan Kishan",
+  "role": "WK",
+  "foreign": false,
+  "base": 200,
+  "rating": 92,
+  "country": "India"
+ },
+ {
+  "id": 1077,
+  "name": "Nitish Kumar Reddy",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 85,
+  "country": "India"
+ },
+ {
+  "id": 1078,
+  "name": "T. Natarajan",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1079,
+  "name": "Khaleel Ahmed",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 83,
+  "country": "India"
+ },
+ {
+  "id": 1080,
+  "name": "Nathan Ellis",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 82,
+  "country": "Overseas"
+ },
+ {
+  "id": 1081,
+  "name": "Brydon Carse",
+  "role": "AR",
+  "foreign": true,
+  "base": 100,
+  "rating": 79,
+  "country": "Overseas"
+ },
+ {
+  "id": 1082,
+  "name": "Eshan Malinga",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1083,
+  "name": "Aniket Verma",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1084,
+  "name": "Harsh Dubey",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 70,
+  "country": "India"
+ },
+ {
+  "id": 1085,
+  "name": "Smaran Ravichandran",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1086,
+  "name": "Krains Fuletra",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1087,
+  "name": "Praful Hinge",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 73,
+  "country": "India"
+ },
+ {
+  "id": 1088,
+  "name": "Sakib Hussain",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 75,
+  "country": "India"
+ },
+ {
+  "id": 1089,
+  "name": "Salil Arora",
+  "role": "WK",
+  "foreign": false,
+  "base": 75,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1090,
+  "name": "Shivang Kumar",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1091,
+  "name": "Yashasvi Jaiswal",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 93,
+  "country": "India"
+ },
+ {
+  "id": 1092,
+  "name": "Ravindra Jadeja",
+  "role": "AR",
+  "foreign": false,
+  "base": 200,
+  "rating": 94,
+  "country": "India"
+ },
+ {
+  "id": 1093,
+  "name": "Jofra Archer",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 92,
+  "country": "Overseas"
+ },
+ {
+  "id": 1094,
+  "name": "Mohammed Shami",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 88,
+  "country": "India"
+ },
+ {
+  "id": 1095,
+  "name": "Dhruv Jurel",
+  "role": "WK",
+  "foreign": false,
+  "base": 150,
+  "rating": 89,
+  "country": "India"
+ },
+ {
+  "id": 1096,
+  "name": "Riyan Parag",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 86,
+  "country": "India"
+ },
+ {
+  "id": 1097,
+  "name": "Ravi Bishnoi",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 85,
+  "country": "India"
+ },
+ {
+  "id": 1098,
+  "name": "Vaibhav Sooryavanshi",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 96,
+  "country": "India"
+ },
+ {
+  "id": 1099,
+  "name": "Sandeep Sharma",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 83,
+  "country": "India"
+ },
+ {
+  "id": 1100,
+  "name": "Nandre Burger",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 81,
+  "country": "Overseas"
+ },
+ {
+  "id": 1101,
+  "name": "Dasun Shanaka",
+  "role": "AR",
+  "foreign": true,
+  "base": 100,
+  "rating": 77,
+  "country": "Overseas"
+ },
+ {
+  "id": 1102,
+  "name": "Donovan Ferreira",
+  "role": "WK",
+  "foreign": true,
+  "base": 100,
+  "rating": 76,
+  "country": "Overseas"
+ },
+ {
+  "id": 1103,
+  "name": "Lhuan-dre Pretorius",
+  "role": "WK",
+  "foreign": true,
+  "base": 100,
+  "rating": 75,
+  "country": "Overseas"
+ },
+ {
+  "id": 1104,
+  "name": "Manimaran Siddharth",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 73,
+  "country": "India"
+ },
+ {
+  "id": 1105,
+  "name": "Shubham Dubey",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1106,
+  "name": "Sushant Mishra",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1107,
+  "name": "Aman Rao Perala",
+  "role": "BAT",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1108,
+  "name": "Brijesh Sharma",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1109,
+  "name": "Yash Raj Punja",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1110,
+  "name": "Rishabh Pant",
+  "role": "WK",
+  "foreign": false,
+  "base": 200,
+  "rating": 92,
+  "country": "India"
+ },
+ {
+  "id": 1111,
+  "name": "KL Rahul",
+  "role": "WK",
+  "foreign": false,
+  "base": 200,
+  "rating": 94,
+  "country": "India"
+ },
+ {
+  "id": 1112,
+  "name": "Axar Patel",
+  "role": "AR",
+  "foreign": false,
+  "base": 200,
+  "rating": 91,
+  "country": "India"
+ },
+ {
+  "id": 1113,
+  "name": "Tristan Stubbs",
+  "role": "BAT",
+  "foreign": true,
+  "base": 150,
+  "rating": 87,
+  "country": "Overseas"
+ },
+ {
+  "id": 1114,
+  "name": "David Miller",
+  "role": "BAT",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1115,
+  "name": "Lungi Ngidi",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 83,
+  "country": "Overseas"
+ },
+ {
+  "id": 1116,
+  "name": "Kyle Jamieson",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 80,
+  "country": "Overseas"
+ },
+ {
+  "id": 1117,
+  "name": "Mukesh Kumar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 81,
+  "country": "India"
+ },
+ {
+  "id": 1118,
+  "name": "Prithvi Shaw",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1119,
+  "name": "Ashutosh Sharma",
+  "role": "BAT",
+  "foreign": false,
+  "base": 150,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1120,
+  "name": "Sameer Rizvi",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1121,
+  "name": "Vipraj Nigam",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 75,
+  "country": "India"
+ },
+ {
+  "id": 1122,
+  "name": "Zeeshan Ansari",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1123,
+  "name": "Auqib Dar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1124,
+  "name": "Madhav Tiwari",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 73,
+  "country": "India"
+ },
+ {
+  "id": 1125,
+  "name": "Tripurana Vijay",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 65,
+  "country": "India"
+ },
+ {
+  "id": 1126,
+  "name": "Shreyas Iyer",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 92,
+  "country": "India"
+ },
+ {
+  "id": 1127,
+  "name": "Hardik Pandya",
+  "role": "AR",
+  "foreign": false,
+  "base": 200,
+  "rating": 93,
+  "country": "India"
+ },
+ {
+  "id": 1128,
+  "name": "Yuzvendra Chahal",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 89,
+  "country": "India"
+ },
+ {
+  "id": 1129,
+  "name": "Marcus Stoinis",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1130,
+  "name": "Marco Jansen",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 84,
+  "country": "Overseas"
+ },
+ {
+  "id": 1131,
+  "name": "Azmatullah Omarzai",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 81,
+  "country": "Overseas"
+ },
+ {
+  "id": 1132,
+  "name": "Xavier Bartlett",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 100,
+  "rating": 79,
+  "country": "Overseas"
+ },
+ {
+  "id": 1133,
+  "name": "Ben Dwarshuis",
+  "role": "AR",
+  "foreign": true,
+  "base": 100,
+  "rating": 78,
+  "country": "Overseas"
+ },
+ {
+  "id": 1134,
+  "name": "Cooper Connolly",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 89,
+  "country": "Overseas"
+ },
+ {
+  "id": 1135,
+  "name": "Prabhsimran Singh",
+  "role": "WK",
+  "foreign": false,
+  "base": 150,
+  "rating": 88,
+  "country": "India"
+ },
+ {
+  "id": 1136,
+  "name": "Shashank Singh",
+  "role": "BAT",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1137,
+  "name": "Harpreet Brar",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1138,
+  "name": "Priyansh Arya",
+  "role": "BAT",
+  "foreign": false,
+  "base": 150,
+  "rating": 83,
+  "country": "India"
+ },
+ {
+  "id": 1139,
+  "name": "Vyshak Vijaykumar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1140,
+  "name": "Yash Thakur",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 77,
+  "country": "India"
+ },
+ {
+  "id": 1141,
+  "name": "Suryansh Shedge",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1142,
+  "name": "Musheer Khan",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1143,
+  "name": "Vishnu Vinod",
+  "role": "WK",
+  "foreign": false,
+  "base": 100,
+  "rating": 71,
+  "country": "India"
+ },
+ {
+  "id": 1144,
+  "name": "Harnoor Pannu",
+  "role": "BAT",
+  "foreign": false,
+  "base": 75,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1145,
+  "name": "Shubman Gill",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 96,
+  "country": "India"
+ },
+ {
+  "id": 1146,
+  "name": "Rashid Khan",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 94,
+  "country": "Overseas"
+ },
+ {
+  "id": 1147,
+  "name": "Jos Buttler",
+  "role": "WK",
+  "foreign": true,
+  "base": 200,
+  "rating": 93,
+  "country": "Overseas"
+ },
+ {
+  "id": 1148,
+  "name": "Kagiso Rabada",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 95,
+  "country": "Overseas"
+ },
+ {
+  "id": 1149,
+  "name": "Mohammed Siraj",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 88,
+  "country": "India"
+ },
+ {
+  "id": 1150,
+  "name": "Sai Sudharsan",
+  "role": "BAT",
+  "foreign": false,
+  "base": 200,
+  "rating": 95,
+  "country": "India"
+ },
+ {
+  "id": 1151,
+  "name": "Washington Sundar",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 83,
+  "country": "India"
+ },
+ {
+  "id": 1152,
+  "name": "Prasidh Krishna",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 86,
+  "country": "India"
+ },
+ {
+  "id": 1153,
+  "name": "Glenn Phillips",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 84,
+  "country": "Overseas"
+ },
+ {
+  "id": 1154,
+  "name": "Jason Holder",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 87,
+  "country": "Overseas"
+ },
+ {
+  "id": 1155,
+  "name": "Tom Banton",
+  "role": "WK",
+  "foreign": true,
+  "base": 100,
+  "rating": 78,
+  "country": "Overseas"
+ },
+ {
+  "id": 1156,
+  "name": "Luke Wood",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 100,
+  "rating": 76,
+  "country": "Overseas"
+ },
+ {
+  "id": 1157,
+  "name": "Rahul Tewatia",
+  "role": "AR",
+  "foreign": false,
+  "base": 150,
+  "rating": 81,
+  "country": "India"
+ },
+ {
+  "id": 1158,
+  "name": "R. Sai Kishore",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 82,
+  "country": "India"
+ },
+ {
+  "id": 1159,
+  "name": "Harshal Patel",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1160,
+  "name": "Arshad Khan",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1161,
+  "name": "Manav Suthar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1162,
+  "name": "Nishant Sindhu",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 71,
+  "country": "India"
+ },
+ {
+  "id": 1163,
+  "name": "Kumar Kushagra",
+  "role": "WK",
+  "foreign": false,
+  "base": 100,
+  "rating": 70,
+  "country": "India"
+ },
+ {
+  "id": 1164,
+  "name": "Gurnoor Brar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 70,
+  "country": "India"
+ },
+ {
+  "id": 1165,
+  "name": "Ashok Sharma",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 75,
+  "rating": 65,
+  "country": "India"
+ },
+ {
+  "id": 1166,
+  "name": "Jayant Yadav",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1167,
+  "name": "Nicholas Pooran",
+  "role": "WK",
+  "foreign": true,
+  "base": 200,
+  "rating": 93,
+  "country": "Overseas"
+ },
+ {
+  "id": 1168,
+  "name": "Kuldeep Yadav",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 91,
+  "country": "India"
+ },
+ {
+  "id": 1169,
+  "name": "Mitchell Marsh",
+  "role": "AR",
+  "foreign": true,
+  "base": 200,
+  "rating": 92,
+  "country": "Overseas"
+ },
+ {
+  "id": 1170,
+  "name": "Aiden Markram",
+  "role": "BAT",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1171,
+  "name": "Sam Curran",
+  "role": "AR",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Overseas"
+ },
+ {
+  "id": 1172,
+  "name": "Josh Inglis",
+  "role": "WK",
+  "foreign": true,
+  "base": 150,
+  "rating": 87,
+  "country": "Overseas"
+ },
+ {
+  "id": 1173,
+  "name": "Mayank Yadav",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1174,
+  "name": "Mohsin Khan",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 87,
+  "country": "India"
+ },
+ {
+  "id": 1175,
+  "name": "Ayush Badoni",
+  "role": "BAT",
+  "foreign": false,
+  "base": 150,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1176,
+  "name": "Shahbaz Ahmed",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1177,
+  "name": "Abdul Samad",
+  "role": "BAT",
+  "foreign": false,
+  "base": 100,
+  "rating": 77,
+  "country": "India"
+ },
+ {
+  "id": 1178,
+  "name": "Digvesh Rathi",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1179,
+  "name": "Akash Singh",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1180,
+  "name": "Arjun Tendulkar",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1181,
+  "name": "Arshin Kulkarni",
+  "role": "AR",
+  "foreign": false,
+  "base": 100,
+  "rating": 70,
+  "country": "India"
+ },
+ {
+  "id": 1182,
+  "name": "Akshat Raghuwanshi",
+  "role": "BAT",
+  "foreign": false,
+  "base": 75,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1183,
+  "name": "Mukul Choudhary",
+  "role": "WK",
+  "foreign": false,
+  "base": 75,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1184,
+  "name": "Prince Yadav",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 150,
+  "rating": 82,
+  "country": "India"
+ },
+ {
+  "id": 1185,
+  "name": "Bevon Jacobs",
+  "role": "BAT",
+  "foreign": true,
+  "base": 200,
+  "rating": 78,
+  "country": "New Zealand"
+ },
+ {
+  "id": 1186,
+  "name": "Daryl Mitchell",
+  "role": "BAT",
+  "foreign": true,
+  "base": 200,
+  "rating": 86,
+  "country": "New Zealand"
+ },
+ {
+  "id": 1187,
+  "name": "Jake Fraser-McGurk",
+  "role": "BAT",
+  "foreign": true,
+  "base": 200,
+  "rating": 84,
+  "country": "Australia"
+ },
+ {
+  "id": 1188,
+  "name": "Shimron Hetmyer",
+  "role": "BAT",
+  "foreign": true,
+  "base": 200,
+  "rating": 85,
+  "country": "West Indies"
+ },
+ {
+  "id": 1189,
+  "name": "Karun Nair",
+  "role": "BAT",
+  "foreign": false,
+  "base": 75,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1190,
+  "name": "Pathum Nissanka",
+  "role": "BAT",
+  "foreign": true,
+  "base": 75,
+  "rating": 81,
+  "country": "Sri Lanka"
+ },
+ {
+  "id": 1191,
+  "name": "Sineth Jayawardena",
+  "role": "BAT",
+  "foreign": true,
+  "base": 75,
+  "rating": 70,
+  "country": "Sri Lanka"
+ },
+ {
+  "id": 1192,
+  "name": "Ben Stokes",
+  "role": "AR",
+  "foreign": true,
+  "base": 200,
+  "rating": 91,
+  "country": "England"
+ },
+ {
+  "id": 1193,
+  "name": "Rachin Ravindra",
+  "role": "AR",
+  "foreign": true,
+  "base": 200,
+  "rating": 86,
+  "country": "New Zealand"
+ },
+ {
+  "id": 1194,
+  "name": "Wanindu Hasaranga",
+  "role": "AR",
+  "foreign": true,
+  "base": 200,
+  "rating": 87,
+  "country": "Sri Lanka"
+ },
+ {
+  "id": 1195,
+  "name": "Duan Jansen",
+  "role": "AR",
+  "foreign": true,
+  "base": 100,
+  "rating": 75,
+  "country": "South Africa"
+ },
+ {
+  "id": 1196,
+  "name": "Nathan Smith",
+  "role": "AR",
+  "foreign": true,
+  "base": 100,
+  "rating": 76,
+  "country": "New Zealand"
+ },
+ {
+  "id": 1197,
+  "name": "Deepak Hooda",
+  "role": "AR",
+  "foreign": false,
+  "base": 75,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1198,
+  "name": "Dian Forrester",
+  "role": "AR",
+  "foreign": true,
+  "base": 75,
+  "rating": 71,
+  "country": "South Africa"
+ },
+ {
+  "id": 1199,
+  "name": "Shamar Springer",
+  "role": "AR",
+  "foreign": true,
+  "base": 75,
+  "rating": 72,
+  "country": "West Indies"
+ },
+ {
+  "id": 1200,
+  "name": "Shai Hope",
+  "role": "WK",
+  "foreign": true,
+  "base": 200,
+  "rating": 83,
+  "country": "West Indies"
+ },
+ {
+  "id": 1201,
+  "name": "Kusal Mendis",
+  "role": "WK",
+  "foreign": true,
+  "base": 100,
+  "rating": 80,
+  "country": "Sri Lanka"
+ },
+ {
+  "id": 1202,
+  "name": "Connor Esterhuizen",
+  "role": "WK",
+  "foreign": true,
+  "base": 75,
+  "rating": 72,
+  "country": "South Africa"
+ },
+ {
+  "id": 1203,
+  "name": "Rahul Tripathi",
+  "role": "WK",
+  "foreign": false,
+  "base": 75,
+  "rating": 79,
+  "country": "India"
+ },
+ {
+  "id": 1204,
+  "name": "Matheesha Pathirana",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 92,
+  "country": "Sri Lanka"
+ },
+ {
+  "id": 1205,
+  "name": "Trent Boult",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 90,
+  "country": "New Zealand"
+ },
+ {
+  "id": 1206,
+  "name": "Anrich Nortje",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 86,
+  "country": "South Africa"
+ },
+ {
+  "id": 1207,
+  "name": "Avesh Khan",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 84,
+  "country": "India"
+ },
+ {
+  "id": 1208,
+  "name": "Deepak Chahar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 200,
+  "rating": 83,
+  "country": "India"
+ },
+ {
+  "id": 1209,
+  "name": "Akash Deep",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 82,
+  "country": "India"
+ },
+ {
+  "id": 1210,
+  "name": "Jaydev Unadkat",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 77,
+  "country": "India"
+ },
+ {
+  "id": 1211,
+  "name": "Tushar Deshpande",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 100,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1212,
+  "name": "Mujeeb Ur Rahman",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 200,
+  "rating": 83,
+  "country": "Afghanistan"
+ },
+ {
+  "id": 1213,
+  "name": "Allah Mohammad Ghazanfar",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 150,
+  "rating": 85,
+  "country": "Afghanistan"
+ },
+ {
+  "id": 1214,
+  "name": "Maheesh Theekshana",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 100,
+  "rating": 82,
+  "country": "Sri Lanka"
+ },
+ {
+  "id": 1215,
+  "name": "Arab Gul",
+  "role": "BOWL",
+  "foreign": true,
+  "base": 75,
+  "rating": 71,
+  "country": "Afghanistan"
+ },
+ {
+  "id": 1216,
+  "name": "Nitish Rana",
+  "role": "BAT",
+  "foreign": false,
+  "base": 50,
+  "rating": 81,
+  "country": "India"
+ },
+ {
+  "id": 1217,
+  "name": "Mahipal Lomror",
+  "role": "BAT",
+  "foreign": false,
+  "base": 40,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1218,
+  "name": "Himmat Singh",
+  "role": "BAT",
+  "foreign": false,
+  "base": 30,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1219,
+  "name": "Pukhraj Mann",
+  "role": "BAT",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1220,
+  "name": "Sahil Parakh",
+  "role": "BAT",
+  "foreign": false,
+  "base": 30,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1221,
+  "name": "Shahrukh Khan",
+  "role": "BAT",
+  "foreign": false,
+  "base": 30,
+  "rating": 77,
+  "country": "India"
+ },
+ {
+  "id": 1222,
+  "name": "Uday Saharan",
+  "role": "BAT",
+  "foreign": false,
+  "base": 30,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1223,
+  "name": "Yash Dhull",
+  "role": "BAT",
+  "foreign": false,
+  "base": 30,
+  "rating": 72,
+  "country": "India"
+ },
+ {
+  "id": 1224,
+  "name": "Khilan Patel",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1225,
+  "name": "Krish Bhagat",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1226,
+  "name": "M Hemanth Reddy",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 63,
+  "country": "India"
+ },
+ {
+  "id": 1227,
+  "name": "Manvanth Kumar",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 65,
+  "country": "India"
+ },
+ {
+  "id": 1228,
+  "name": "Nehal Wadhera",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 80,
+  "country": "India"
+ },
+ {
+  "id": 1229,
+  "name": "Prashant Veer",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 75,
+  "country": "India"
+ },
+ {
+  "id": 1230,
+  "name": "Sukhdeep Singh Bajwa",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1231,
+  "name": "Vikalp Tiwari",
+  "role": "AR",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1232,
+  "name": "Abishek Porel",
+  "role": "WK",
+  "foreign": false,
+  "base": 40,
+  "rating": 79,
+  "country": "India"
+ },
+ {
+  "id": 1233,
+  "name": "Bipin Saurabh",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1234,
+  "name": "Mohammed Azharuddeen",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 69,
+  "country": "India"
+ },
+ {
+  "id": 1235,
+  "name": "Ravi Singh",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 63,
+  "country": "India"
+ },
+ {
+  "id": 1236,
+  "name": "SDNV Prasad",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1237,
+  "name": "Siddharth Joon",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 78,
+  "country": "India"
+ },
+ {
+  "id": 1238,
+  "name": "Tejasvi Dahiya",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1239,
+  "name": "Yash Dalal",
+  "role": "WK",
+  "foreign": false,
+  "base": 30,
+  "rating": 63,
+  "country": "India"
+ },
+ {
+  "id": 1240,
+  "name": "Abhilash Shetty",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1241,
+  "name": "Mohammed Izhar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 63,
+  "country": "India"
+ },
+ {
+  "id": 1242,
+  "name": "Money Grewal",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1243,
+  "name": "Naman Tiwari",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 67,
+  "country": "India"
+ },
+ {
+  "id": 1244,
+  "name": "Onkar Tarmale",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1245,
+  "name": "Pratyush Kumar",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1246,
+  "name": "Raj Limbani",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 68,
+  "country": "India"
+ },
+ {
+  "id": 1247,
+  "name": "Satyanarayana Raju",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1248,
+  "name": "Badal Rawat",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ },
+ {
+  "id": 1249,
+  "name": "Bailapudi Yeswanth",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1250,
+  "name": "Gurdeep Singh Sodhi",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1251,
+  "name": "Kartik Chadha",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 66,
+  "country": "India"
+ },
+ {
+  "id": 1252,
+  "name": "Kumar Kartikeya",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 74,
+  "country": "India"
+ },
+ {
+  "id": 1253,
+  "name": "Mayank Markande",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 76,
+  "country": "India"
+ },
+ {
+  "id": 1254,
+  "name": "Satvik Deswal",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 62,
+  "country": "India"
+ },
+ {
+  "id": 1255,
+  "name": "Shivam Shukla",
+  "role": "BOWL",
+  "foreign": false,
+  "base": 30,
+  "rating": 64,
+  "country": "India"
+ }
+]
